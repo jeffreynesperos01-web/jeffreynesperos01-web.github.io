@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | [YOUR NAME] · AI Automation Specialist</title>
+<meta name="description" content="Tell me what your team currently does manually. I'll help evaluate whether automation is practical and what a first version could involve.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="navwrap">
+    <a href="index.html" class="brandmark"><span class="bm-dot"></span>[YOUR NAME]</a>
+    <ul class="navlist">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="case-studies.html">Case Studies</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="index.html#process">Process</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="current">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-primary nav-cta desktop-only">Book an Automation Audit</a>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="case-studies.html">Case Studies</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="index.html#process">Process</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page-header wrap">
+  <span class="eyebrow">Contact</span>
+  <h1>Let's find the workflow worth automating.</h1>
+  <p>Tell me what your team currently does manually, which tools you use, and what you want to improve. I'll use the information to evaluate whether automation is practical and what a first version could involve.</p>
+</div>
+
+<section class="wrap">
+  <div class="two-col">
+    <div>
+      <div class="form-box">
+        <form id="contact-form" novalidate>
+
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="f-name">Name</label>
+              <input type="text" id="f-name" name="name" required>
+              <div class="form-error" style="display:none;">Please enter your name.</div>
+            </div>
+            <div class="form-row">
+              <label for="f-email">Email</label>
+              <input type="email" id="f-email" name="email" required>
+              <div class="form-error" style="display:none;">Please enter a valid email.</div>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="f-company">Company or project <span class="opt">(optional)</span></label>
+              <input type="text" id="f-company" name="company">
+            </div>
+            <div class="form-row">
+              <label for="f-website">Website <span class="opt">(optional)</span></label>
+              <input type="text" id="f-website" name="website" placeholder="https://">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="f-workflow">Current workflow</label>
+            <textarea id="f-workflow" name="workflow" required placeholder="Walk me through what you currently do manually, step by step."></textarea>
+            <div class="form-error" style="display:none;">Please describe your current workflow.</div>
+          </div>
+
+          <div class="form-row">
+            <label for="f-problem">Main problem</label>
+            <textarea id="f-problem" name="problem" required placeholder="What's slow, expensive, error-prone, or frustrating about it?"></textarea>
+            <div class="form-error" style="display:none;">Please describe the main problem.</div>
+          </div>
+
+          <div class="form-row">
+            <label for="f-tools">Tools currently used</label>
+            <input type="text" id="f-tools" name="tools" required placeholder="e.g. Gmail, Google Sheets, HubSpot">
+            <div class="form-error" style="display:none;">Please list your current tools.</div>
+          </div>
+
+          <div class="form-row">
+            <label for="f-outcome">Desired outcome</label>
+            <textarea id="f-outcome" name="outcome" required placeholder="What would 'solved' look like for you?"></textarea>
+            <div class="form-error" style="display:none;">Please describe your desired outcome.</div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="f-volume">Approx. monthly workflow volume <span class="opt">(optional)</span></label>
+              <input type="text" id="f-volume" name="volume" placeholder="e.g. ~200 leads/month">
+            </div>
+            <div class="form-row">
+              <label for="f-budget">Budget range <span class="opt">(optional)</span></label>
+              <select id="f-budget" name="budget">
+                <option value="">Select a range</option>
+                <option>Under $500</option>
+                <option>$500 – $1,500</option>
+                <option>$1,500 – $5,000</option>
+                <option>$5,000+</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="f-timeline">Desired timeline <span class="opt">(optional)</span></label>
+              <input type="text" id="f-timeline" name="timeline" placeholder="e.g. within 2 weeks">
+            </div>
+            <div class="form-row">
+              <label for="f-contact-method">Preferred contact method <span class="opt">(optional)</span></label>
+              <select id="f-contact-method" name="contact_method">
+                <option value="">Select</option>
+                <option>Email</option>
+                <option>Upwork message</option>
+                <option>WhatsApp</option>
+                <option>Call / video</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="checkbox-row">
+            <input type="checkbox" id="f-ack" name="acknowledge" required>
+            <label for="f-ack" style="font-weight:400;">I understand that submitting this form does not guarantee an automation project or a specific result.</label>
+          </div>
+          <div class="form-error checkbox-error" style="display:none;">Please check this box to continue.</div>
+
+          <button type="submit" class="btn btn-primary btn-block">Book an Automation Audit</button>
+          <div id="form-success" class="form-success">Thanks, your message has been received. I'll reply within 24 hours.</div>
+        </form>
+      </div>
+    </div>
+
+    <div>
+      <h3 style="font-size:16px;margin-bottom:16px;">Other ways to reach me</h3>
+      <div class="contact-alt">
+        <div class="contact-alt-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v12H3Z"/><path d="M3 6l9 7 9-7"/></svg>
+          <div><div class="cal-label">Email</div><div class="cal-val ph">[YOUR EMAIL]</div></div>
+        </div>
+        <div class="contact-alt-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>
+          <div><div class="cal-label">Upwork</div><div class="cal-val ph">[YOUR UPWORK PROFILE]</div></div>
+        </div>
+        <div class="contact-alt-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5M12 16v-3a2 2 0 0 1 4 0v3"/></svg>
+          <div><div class="cal-label">LinkedIn</div><div class="cal-val ph">[YOUR LINKEDIN]</div></div>
+        </div>
+        <div class="contact-alt-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v4M17 4v4M3 10h18"/></svg>
+          <div><div class="cal-label">Booking link</div><div class="cal-val ph">[YOUR BOOKING LINK]</div></div>
+        </div>
+      </div>
+      <p style="font-size:13px;color:var(--ink-faint);margin-top:20px;">This form does not store data anywhere yet. Connect it to a form backend (e.g. Formspree, a webhook into your own n8n instance, or a serverless function) before publishing live.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer wrap">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="brandmark"><span class="bm-dot"></span>[YOUR NAME]</div>
+      <p>AI Automation Specialist. I design and build AI-powered workflows that eliminate repetitive work, improve business operations, and help teams move faster.</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h5>Site</h5>
+        <ul><li><a href="case-studies.html">Case Studies</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="faq.html">FAQ</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul><li><a href="mailto:youremail@example.com">[YOUR EMAIL]</a></li><li><a href="#">[YOUR UPWORK PROFILE]</a></li><li><a href="#">[YOUR LINKEDIN]</a></li><li><a href="#">[YOUR GITHUB, IF AVAILABLE]</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <ul><li><a href="#">Privacy Policy <span class="ph">[placeholder]</span></a></li></ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span class="js-year"></span> [YOUR NAME]. All rights reserved.</span>
+    <a href="#" class="back-to-top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

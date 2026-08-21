@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case Study: Real Estate Lead Follow-Up Automation | [YOUR NAME]</title>
+<meta name="description" content="A planned automation that texts new real estate leads within minutes and follows up automatically if they don't respond.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="navwrap">
+    <a href="index.html" class="brandmark"><span class="bm-dot"></span>[YOUR NAME]</a>
+    <ul class="navlist">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="case-studies.html" class="current">Case Studies</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="index.html#process">Process</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-primary nav-cta desktop-only">Book an Automation Audit</a>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu"><ul>
+    <li><a href="index.html">Home</a></li><li><a href="case-studies.html">Case Studies</a></li>
+    <li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+  </ul></div>
+</nav>
+
+<div class="page-header wrap">
+  <span class="eyebrow">Case Study</span>
+  <h1>Real Estate Lead Follow-Up Automation</h1>
+</div>
+
+<section class="wrap-narrow">
+
+  <!-- A. PROJECT SNAPSHOT -->
+  <div class="cs-snapshot">
+    <div class="snap-cell"><div class="snap-label">Project Type</div><div class="snap-val">Lead Management Automation</div></div>
+    <div class="snap-cell"><div class="snap-label">Client Type</div><div class="snap-val ph">[Add client type]</div></div>
+    <div class="snap-cell"><div class="snap-label">Status</div><div class="snap-val">Spec project (planned, not yet built)</div></div>
+    <div class="snap-cell"><div class="snap-label">Timeline</div><div class="snap-val ph">[Add timeline once built]</div></div>
+    <div class="snap-cell"><div class="snap-label">My Role</div><div class="snap-val">Planned: process mapping, workflow design, build, testing</div></div>
+    <div class="snap-cell"><div class="snap-label">Tools Used</div><div class="snap-val">n8n, Twilio, CRM (e.g. HubSpot / Follow Up Boss), OpenAI</div></div>
+    <div class="snap-cell"><div class="snap-label">Main Result</div><div class="snap-val ph">Not yet available. Not built yet</div></div>
+    <div class="snap-cell"><div class="snap-label">Demo</div><div class="snap-val ph">[Insert demo link once built]</div></div>
+  </div>
+
+  <!-- B. EXECUTIVE SUMMARY -->
+  <div class="cs-section">
+    <h2>Executive Summary</h2>
+    <p>Real estate leads from sites like Zillow and website contact forms often don't get a first response for hours, and by then many have gone cold. This page documents a planned automation that would text new leads within minutes of submission and follow up again if they don't respond. It has not been built yet. This is the design and plan, written up before development starts, so the thinking is transparent rather than presented as a finished result.</p>
+  </div>
+
+  <!-- C. THE BUSINESS PROBLEM -->
+  <div class="cs-section">
+    <h2>The Business Problem</h2>
+    <p>Agents get leads from multiple sources throughout the day but can't realistically watch every inbox and form submission in real time. By the time someone gets around to replying, a meaningful share of leads have already contacted a competitor or lost interest.</p>
+    <p>Who is affected: agents and small brokerages without a dedicated intake person. What's at risk: lost commissions on leads that were reachable, just not reached fast enough. Desired outcome: an instant first response, with a human still handling the actual conversation once a lead engages.</p>
+  </div>
+
+  <!-- D. BEFORE WORKFLOW -->
+  <div class="cs-section">
+    <h2>Before: The Manual Workflow</h2>
+    <div class="flow-vertical">
+      <div class="flow-step">Manual trigger: <span class="fs-arrow">agent checks email or CRM notification</span></div>
+      <div class="flow-step">Manual review: <span class="fs-arrow">reads the lead's details and source</span></div>
+      <div class="flow-step">Copy and paste: <span class="fs-arrow">contact info copied into phone or CRM</span></div>
+      <div class="flow-step">Spreadsheet update: <span class="fs-arrow">lead logged manually, if at all</span></div>
+      <div class="flow-step">Manual notification: <span class="fs-arrow">none, unless the agent happens to be free</span></div>
+      <div class="flow-step">Manual follow-up: <span class="fs-arrow">a text sent whenever the agent gets a free moment, sometimes hours later</span></div>
+    </div>
+  </div>
+
+  <!-- E. AUTOMATION SOLUTION -->
+  <div class="cs-section">
+    <h2>The Planned Automation</h2>
+    <p>In plain terms: the moment a new lead comes in from a form or listing site, the system would send a friendly first text within minutes, log the lead in the CRM, and send a second follow-up a few days later if there's been no reply. An agent still handles every real conversation. The automation only handles the instant first response and the scheduled nudge, not the actual sales conversation.</p>
+    <div class="flow-vertical">
+      <div class="flow-step">Trigger: <span class="fs-arrow">new lead submitted via form or listing site webhook</span></div>
+      <div class="flow-step">Data collection: <span class="fs-arrow">name, phone number, and property interest extracted</span></div>
+      <div class="flow-step">AI interpretation: <span class="fs-arrow">first-message draft personalized to the property or inquiry</span></div>
+      <div class="flow-step">Business rules: <span class="fs-arrow">checks lead hasn't already been contacted today</span></div>
+      <div class="flow-step approval">Human approval: <span class="fs-arrow">agent can review message templates before they go live</span></div>
+      <div class="flow-step output">Automated action: <span class="fs-arrow">SMS sent within minutes, lead logged in CRM</span></div>
+      <div class="flow-step">Logging and notification: <span class="fs-arrow">follow-up scheduled automatically if no reply in 2 days</span></div>
+    </div>
+  </div>
+
+  <!-- F. SYSTEM ARCHITECTURE -->
+  <div class="cs-section">
+    <h2>System Architecture (Planned)</h2>
+    <div class="arch-grid">
+      <div class="arch-layer"><div class="al-name">Input</div><div class="al-desc">Webhook from lead form or listing site integration</div></div>
+      <div class="arch-layer"><div class="al-name">AI</div><div class="al-desc">Personalizes the first message based on property or inquiry details</div></div>
+      <div class="arch-layer"><div class="al-name">Logic</div><div class="al-desc">Duplicate-contact checks, reply detection, follow-up scheduling window</div></div>
+      <div class="arch-layer"><div class="al-name">Output</div><div class="al-desc">SMS via Twilio, CRM record created or updated</div></div>
+      <div class="arch-layer"><div class="al-name">Monitoring</div><div class="al-desc">Execution logs in n8n, delivery failure alerts</div></div>
+    </div>
+  </div>
+
+  <!-- G. MY CONTRIBUTION -->
+  <div class="cs-section">
+    <h2>Planned Contribution</h2>
+    <p>This is the work planned once the build begins, not work already completed:</p>
+    <ul class="contribution-list">
+      <li>Process mapping</li>
+      <li>Workflow design</li>
+      <li>Prompt engineering</li>
+      <li>API integration</li>
+      <li>Automation build</li>
+      <li>Testing</li>
+      <li>Documentation</li>
+      <li>Deployment</li>
+    </ul>
+  </div>
+
+  <!-- H. TOOLS AND WHY -->
+  <div class="cs-section">
+    <h2>Tools and Why</h2>
+    <table class="tools-table">
+      <tr><th>Tool</th><th>Role in System</th><th>Reason for Use</th></tr>
+      <tr><td>n8n</td><td>Workflow orchestration</td><td>Connects the lead webhook, AI step, and messaging action</td></tr>
+      <tr><td>Twilio</td><td>SMS sending</td><td>Reliable, widely-supported SMS API for time-sensitive outbound texts</td></tr>
+      <tr><td>OpenAI</td><td>Message personalization</td><td>Drafts a first message that references the specific inquiry, not a generic template</td></tr>
+      <tr><td>CRM (HubSpot / Follow Up Boss)</td><td>Lead record and history</td><td>Keeps the agent's existing pipeline as the single source of truth</td></tr>
+    </table>
+  </div>
+
+  <!-- I. DEMO -->
+  <div class="cs-section">
+    <h2>Demo</h2>
+    <div class="demo-placeholder">▶ This is a planned build. Once it's built, a Loom walkthrough and sample messages will go here: <span class="ph">[Insert demo link once built]</span></div>
+  </div>
+
+  <!-- J. RESULTS -->
+  <div class="cs-section">
+    <h2>Results</h2>
+    <table class="results-table">
+      <tr><th>Metric</th><th>Before</th><th>After</th><th>Change</th></tr>
+      <tr><td>Time to first response</td><td class="ph">[Add data once built]</td><td class="ph">[Add data once built]</td><td class="ph">[Add data once built]</td></tr>
+      <tr><td>Leads contacted same day</td><td class="ph">[Add data once built]</td><td class="ph">[Add data once built]</td><td class="ph">[Add data once built]</td></tr>
+    </table>
+    <div class="result-note" style="margin-top:16px;">Results not yet available. This is a spec project. It has not been built or tested yet.</div>
+  </div>
+
+  <!-- K. SAFETY AND RELIABILITY -->
+  <div class="cs-section">
+    <h2>Safety and Reliability (Planned)</h2>
+    <ul class="safety-list">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Message templates reviewed and approved by the agent before going live</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Duplicate-contact checks to avoid texting the same lead twice in one day</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Opt-out handling built in from the start, not added afterward</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Execution logs planned for every send, for auditing and troubleshooting</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Known open question: exact wording that reads as helpful rather than automated still needs testing with real leads</li>
+    </ul>
+  </div>
+
+  <!-- L. LESSONS LEARNED -->
+  <div class="cs-section">
+    <h2>Open Questions to Resolve During the Build</h2>
+    <p>Since this hasn't been built yet, there aren't lessons learned to report. What's listed here instead are the real open questions this design still needs to answer once building starts:</p>
+    <p><strong>Message tone:</strong> how to phrase an instant automated text so it reads as prompt and helpful, not robotic or pushy.</p>
+    <p><strong>Timing:</strong> whether an instant reply at 2am should actually send instantly, or wait for a more reasonable hour.</p>
+    <p><strong>Escalation:</strong> <span class="ph">[Add how you'd want urgent replies flagged to the agent once you design that part]</span></p>
+  </div>
+
+  <!-- M. CTA -->
+  <div class="cs-section">
+    <div class="cta-box">
+      <h2>Need a similar workflow?</h2>
+      <p>Tell me how your leads come in right now, and how fast you're actually able to respond to them.</p>
+      <div class="btn-row" style="justify-content:center;">
+        <a href="contact.html" class="btn btn-light">Book an Automation Audit</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<footer class="site-footer wrap">
+  <div class="footer-bottom" style="border-top:none;padding-top:0;">
+    <span>© <span class="js-year"></span> [YOUR NAME]. All rights reserved.</span>
+    <a href="case-studies.html" class="back-to-top">← Back to Case Studies</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
